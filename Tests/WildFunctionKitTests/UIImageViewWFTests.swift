@@ -1,3 +1,4 @@
+#if os(iOS)
 import Foundation
 import Kingfisher
 import Testing
@@ -220,3 +221,5 @@ struct UIImageViewWFTests {
         #expect(await waitUntil { cleared.result != nil })
     }
 }
+
+#endif

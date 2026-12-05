@@ -1,3 +1,4 @@
+#if os(iOS)
 import UIKit
 
 // MARK: - From hex
@@ -188,3 +189,5 @@ private extension String {
         Array(self).wf_chunked(size: 2).map { String($0) }
     }
 }
+
+#endif

@@ -12,6 +12,8 @@ let package = Package(
     name: "WildFunctionKit",
     platforms: [
         .iOS("18.4"),
+        .watchOS("11.0"),
+        .macOS("15.0"),
     ],
     products: [
         .library(name: "WildFunctionKit", targets: ["WildFunctionKit"]),
@@ -25,7 +27,8 @@ let package = Package(
             name: "WildFunctionKit",
             dependencies: [
                 .product(name: "SmartCodable", package: "SmartCodable"),
-                .product(name: "Kingfisher", package: "Kingfisher"),
+                // 只有 iOS 用到（UIImageView 扩展），手表和 Mac 不链接图片库。
+                .product(name: "Kingfisher", package: "Kingfisher", condition: .when(platforms: [.iOS])),
             ],
             swiftSettings: strictSettings
         ),

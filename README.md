@@ -2,17 +2,18 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Base utilities for WildFunction iOS apps: crash-safe type extensions, hex colors, remote images, lenient JSON decoding, logging.
+Base utilities for WildFunction apps (iOS, watchOS, macOS): crash-safe type extensions, hex colors, remote images, lenient JSON decoding, logging.
 
 ## Requirements
 
-- iOS 18.4+, UIKit, Swift 6 language mode, Xcode 26+
-- Dependencies: SmartCodable (JSON), Kingfisher (images)
+- iOS 18.4+ / watchOS 11+ / macOS 15+, Swift 6 language mode, Xcode 26+
+- UIKit extensions (`UIColor`, `UIImageView`, `UIResponder`) and remote images are iOS only; everything else works on all three platforms
+- Dependencies: SmartCodable (JSON), Kingfisher (images, linked on iOS only)
 
 ## Install
 
 ```swift
-.package(url: "https://github.com/WildFunction/WildFunctionKit.git", from: "0.2.1")
+.package(url: "https://github.com/WildFunction/WildFunctionKit.git", from: "0.3.0")
 // target dependency: .product(name: "WildFunctionKit", package: "WildFunctionKit")
 ```
 

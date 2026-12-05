@@ -1,3 +1,4 @@
+#if os(iOS)
 import UIKit
 
 /// Options for loading a remote image.
@@ -35,3 +36,5 @@ public enum RemoteImageError: Error, Equatable, Sendable {
     /// Download or decoding failed, with the underlying description.
     case failed(String)
 }
+
+#endif

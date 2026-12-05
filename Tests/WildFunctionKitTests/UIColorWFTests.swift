@@ -1,3 +1,4 @@
+#if os(iOS)
 import Testing
 import UIKit
 @testable import WildFunctionKit
@@ -147,3 +148,5 @@ struct UIColorWFTests {
         #expect(color.resolvedColor(with: UITraitCollection(userInterfaceStyle: .dark)).wf_hexString() == "#000000")
     }
 }
+
+#endif

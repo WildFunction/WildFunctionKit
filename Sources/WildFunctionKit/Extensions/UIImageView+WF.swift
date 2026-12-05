@@ -1,3 +1,4 @@
+#if os(iOS)
 import Kingfisher
 import UIKit
 
@@ -121,3 +122,5 @@ public enum RemoteImageCache {
         }
     }
 }
+
+#endif

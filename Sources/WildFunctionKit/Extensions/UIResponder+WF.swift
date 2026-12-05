@@ -1,3 +1,4 @@
+#if os(iOS)
 import UIKit
 
 extension UIResponder {
@@ -17,3 +18,5 @@ extension UIResponder {
         (next as? UIViewController) ?? next?.wf_nearestViewController
     }
 }
+
+#endif

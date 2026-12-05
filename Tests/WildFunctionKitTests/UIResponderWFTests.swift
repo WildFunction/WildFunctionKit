@@ -1,3 +1,4 @@
+#if os(iOS)
 import Testing
 import UIKit
 @testable import WildFunctionKit
@@ -51,3 +52,5 @@ struct UIResponderWFTests {
         #expect(view.wf_nearestViewController == nil)
     }
 }
+
+#endif

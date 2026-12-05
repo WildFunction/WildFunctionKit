@@ -2,17 +2,18 @@
 
 [English](README.md) | 简体中文
 
-WildFunction iOS App 的基础工具库：不会崩溃的类型扩展、hex 颜色、远程图片、JSON 容错解析、日志。
+WildFunction App（iOS、watchOS、macOS）的基础工具库：不会崩溃的类型扩展、hex 颜色、远程图片、JSON 容错解析、日志。
 
 ## 环境要求
 
-- iOS 18.4+，UIKit，Swift 6 语言模式，Xcode 26+
-- 依赖：SmartCodable（JSON）、Kingfisher（图片）
+- iOS 18.4+ / watchOS 11+ / macOS 15+，Swift 6 语言模式，Xcode 26+
+- UIKit 扩展（`UIColor`、`UIImageView`、`UIResponder`）和远程图片只在 iOS 上可用，其余三个平台都能用
+- 依赖：SmartCodable（JSON）、Kingfisher（图片，只在 iOS 上链接）
 
 ## 安装
 
 ```swift
-.package(url: "https://github.com/WildFunction/WildFunctionKit.git", from: "0.2.1")
+.package(url: "https://github.com/WildFunction/WildFunctionKit.git", from: "0.3.0")
 // target 依赖：.product(name: "WildFunctionKit", package: "WildFunctionKit")
 ```
 
